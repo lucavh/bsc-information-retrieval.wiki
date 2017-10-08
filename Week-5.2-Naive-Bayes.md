@@ -31,11 +31,11 @@ The goal of this assignment is to perform text classification using the Naive Ba
     def ApplyMultinomialNB(C, V, prior, condprob, d):
         scores = [] # initialize list for scores
         for c in C:
-            score = prior[c] # start with Pc score
+            score = math.log10(prior[c]) # start with Pc score
             for t in tokenize(text):
                 if t in V:
-                    score = score * condprob[t][c] # multiply Pc score with every Ptk score
+                    score += math.log10(condprob[t][c]) # multiply Pc score with every Ptk score
                 else:
-                    score = score * (1.0 / len(V)) # this is for when a term doesn't occur in the vocabulary (so there is no Ptk score) 
+                    score += math.log10((1.0 / len(V))) # for when term doesn't occur in vocabulary (no Ptk score) 
             scores.append(score)
         return scores
