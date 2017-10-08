@@ -1,3 +1,4 @@
+# CSV to Pandas dataframe
 For this assignment, a collection of Dutch parliamentary questions will be used. The original dataset is in a CSV format. This CSV format needs to be converted to a Pandas data frame:
 
     kvrdf = pd.read_csv('http://maartenmarx.nl/teaching/zoekmachines/LectureNotes/MySQL/KVR.csv.gz', 
@@ -7,8 +8,8 @@ For this assignment, a collection of Dutch parliamentary questions will be used.
 This gives the following result:
 ![Pandas dataframe](https://i.imgur.com/nFDf9zl.png)
 
-***
 
+# Normalizing data
 Since the column "ministerie" contains values like "Justitie" and "Justitie (JUS), the values in this column need to be normalized. Regex is used for normalizing the values: 
 
     kvrdf.ministerie = kvrdf.ministerie.str.replace('Justitie( \(JUS\))?', 'Justitie (JUS)')
@@ -22,8 +23,8 @@ Since the column "ministerie" contains values like "Justitie" and "Justitie (JUS
     kvrdf.ministerie = kvrdf.ministerie.str.replace('Economische Zaken( \(EZ\))?', 'Economische Zaken (EZ)')
     kvrdf.ministerie = kvrdf.ministerie.str.replace('Landbouw, Natuurbeheer en Visserij( \(LNV\))?', 'Landbouw, Natuurbeheer en Visserij (LNV)')
 
-***
 
+# Filtering data
 After normalizing, ten miniseries are chosen to work with. Therefore a selection of the dataset is made, containing only the ten most occurring ministeries:
 
     # Find top 10 ministeries
@@ -32,7 +33,6 @@ After normalizing, ten miniseries are chosen to work with. Therefore a selection
     # Create a new dataframe with only the top 10 ministeries
     kvrdf2 = kvrdf[kvrdf['ministerie'].isin(ministeries)]
 
-***
 
 The last step is to correct a few errors in the cell values of the index and the column "ministerie":
 
