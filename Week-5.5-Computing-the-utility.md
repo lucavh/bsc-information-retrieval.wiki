@@ -99,7 +99,7 @@ The result is as follows:
 *   verlening (score: 0.00182759268941)
 *   onnodige (score: 0.00166011914272)
 
-** Class: Volksgezondheid, Welzijn en Sport (VWS)**
+**Class: Volksgezondheid, Welzijn en Sport (VWS)**
 *   hermann (score: 0.00756370543576)
 *   tehuis (score: 0.00549958037999)
 *   kalenderjaar (score: 0.00375163060542)
