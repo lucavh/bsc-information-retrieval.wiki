@@ -7,7 +7,6 @@ Before splitting the dataset, an extra column "tokenized" is added containing th
    
     # Create a new column with contents from 'titel', 'vraag' and 'antwoord' tokenized 
     kvrdf2['tokenized'] = kvrdf2.apply(lambda row: tokenize(row.titel+row.vraag+row.antwoord), axis=1)
-kvrdf2.head()
 
 After this new column is added, the data is split up in the training set and the test set:
 
