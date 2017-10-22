@@ -4,9 +4,17 @@ More information about this course can be found [here](http://mashup2.science.uv
 
 ***
 
-Student information:
+### Student information:
 * Sophie Ensing ()
 * Mitchell Kuin (10764631)
 * Luca Verhees (10837833)
 
- 
+***
+### Table of contents
+1. [Overview](https://github.com/lucavh/IK_zoekmachines/wiki/1.-Overview)
+2. [SERP](https://github.com/lucavh/IK_zoekmachines/wiki/2.-SERP)
+3. [Advanced search](https://github.com/lucavh/IK_zoekmachines/wiki/3.-Advanced-search)
+4. [Word cloud representation](https://github.com/lucavh/IK_zoekmachines/wiki/4.-Word-cloud-representation)
+5. [Timeline view](https://github.com/lucavh/IK_zoekmachines/wiki/5.-Timeline-view)
+6. [Faceted Search](https://github.com/lucavh/IK_zoekmachines/wiki/6.-Faceted-search)
+7. [Evaluation](https://github.com/lucavh/IK_zoekmachines/wiki/7.-Evaluation)
