@@ -5,7 +5,7 @@ More information about this course can be found [here](http://mashup2.science.uv
 ***
 
 ### Student information:
-* Sophie Ensing ()
+* Sophie Ensing (10751297)
 * Mitchell Kuin (10764631)
 * Luca Verhees (10837833)
 
