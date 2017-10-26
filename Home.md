@@ -10,6 +10,11 @@ More information about this course can be found [here](http://mashup2.science.uv
 * Luca Verhees (10837833)
 
 ***
+
+### Link to presentation
+Presentation can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/Zoekmachines.pdf).
+
+***
 ### Table of contents
 1. [Overview](https://github.com/lucavh/IK_zoekmachines/wiki/1.-Overview)
 2. [SERP](https://github.com/lucavh/IK_zoekmachines/wiki/2.-SERP)
