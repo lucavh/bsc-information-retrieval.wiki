@@ -11,6 +11,7 @@ More information about this course can be found [here](http://mashup2.science.uv
 
 ***
 ### Table of contents
+
 1. [Overview](https://github.com/lucavh/IK_zoekmachines/wiki/1.-Overview)
 2. [SERP](https://github.com/lucavh/IK_zoekmachines/wiki/2.-SERP)
 3. [Advanced search](https://github.com/lucavh/IK_zoekmachines/wiki/3.-Advanced-search)
