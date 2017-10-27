@@ -14,7 +14,8 @@ More information about this course can be found [here](http://mashup2.science.uv
 ### Link to presentation
 Presentation can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/presentation.pdf).
 
-### Link to the iPython Notebook containing all the code can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/Preprocess_data.ipynb).
+### Link to the iPython Notebook
+iPython Notebook containing all the code can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/Preprocess_data.ipynb).
 
 ***
 ### Table of contents
