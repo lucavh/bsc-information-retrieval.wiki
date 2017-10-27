@@ -29,4 +29,4 @@ Link to the **presentation** can be found [here](https://github.com/lucavh/IK_zo
 
 Link to the **iPython Notebook** containing all the code can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/Preprocess_data.ipynb).
 
-Link to the screencast of the final search engine can be found [here](https://github.com/lucavh/IK_zoekmachines/wiki/8.-DEMO-(screencast)).
+Link to the **screencast** of the final search engine can be found [here](https://github.com/lucavh/IK_zoekmachines/wiki/8.-DEMO-(screencast)).
