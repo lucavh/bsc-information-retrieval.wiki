@@ -10,14 +10,6 @@ More information about this course can be found [here](http://mashup2.science.uv
 * Luca Verhees (10837833)
 
 ***
-
-### Link to presentation
-Presentation can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/presentation.pdf).
-
-### Link to the iPython Notebook
-iPython Notebook containing all the code can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/Preprocess_data.ipynb).
-
-***
 ### Table of contents
 1. [Overview](https://github.com/lucavh/IK_zoekmachines/wiki/1.-Overview)
 2. [SERP](https://github.com/lucavh/IK_zoekmachines/wiki/2.-SERP)
@@ -26,3 +18,11 @@ iPython Notebook containing all the code can be found [here](https://github.com/
 5. [Timeline view](https://github.com/lucavh/IK_zoekmachines/wiki/5.-Timeline-view)
 6. [Faceted Search](https://github.com/lucavh/IK_zoekmachines/wiki/6.-Faceted-search)
 7. [Evaluation](https://github.com/lucavh/IK_zoekmachines/wiki/7.-Evaluation)
+
+***
+
+### Link to presentation
+Presentation can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/presentation.pdf).
+
+### Link to the iPython Notebook
+iPython Notebook containing all the code can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/Preprocess_data.ipynb).
