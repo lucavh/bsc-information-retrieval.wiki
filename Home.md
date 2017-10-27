@@ -13,6 +13,7 @@ More information about this course can be found [here](http://mashup2.science.uv
 5. [Timeline view](https://github.com/lucavh/IK_zoekmachines/wiki/5.-Timeline-view)
 6. [Faceted Search](https://github.com/lucavh/IK_zoekmachines/wiki/6.-Faceted-search)
 7. [Evaluation](https://github.com/lucavh/IK_zoekmachines/wiki/7.-Evaluation)
+8. [DEMO (screencast)](https://github.com/lucavh/IK_zoekmachines/wiki/8.-DEMO-(screencast))
 
 ***
 
@@ -23,8 +24,9 @@ More information about this course can be found [here](http://mashup2.science.uv
 
 ***
 
-### Link to presentation
-Presentation can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/presentation.pdf).
+### Quick links
+Link to the **presentation** can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/presentation.pdf).
 
-### Link to the iPython Notebook
-iPython Notebook containing all the code can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/Preprocess_data.ipynb).
+Link to the **iPython Notebook** containing all the code can be found [here](https://github.com/lucavh/IK_zoekmachines/blob/master/Preprocess_data.ipynb).
+
+Link to the screencast of the final search engine can be found [here](https://github.com/lucavh/IK_zoekmachines/wiki/8.-DEMO-(screencast)).
